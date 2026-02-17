@@ -1,0 +1,9 @@
+# Microsoft Graph API / SharePoint
+msal>=1.28.0
+requests>=2.31.0
+
+# Vimeo API
+PyVimeo>=1.2.0
+
+# Environment configuration
+python-dotenv>=1.0.0

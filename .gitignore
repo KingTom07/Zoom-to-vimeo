@@ -1,0 +1,22 @@
+# Secrets
+.env
+client_secret.json
+youtube_token.json
+
+# Temp files
+temp/
+*.mp4
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
